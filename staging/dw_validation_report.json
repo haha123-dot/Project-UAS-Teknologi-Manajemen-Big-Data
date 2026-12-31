@@ -1,0 +1,14 @@
+{
+  "database": "pdm_dw",
+  "csv_rows": 10000,
+  "checks": {
+    "table_exists_dim_machine": true,
+    "table_exists_fact_pdm_transformed": true,
+    "dim_machine_rows": 100,
+    "fact_pdm_transformed_rows": 10000,
+    "null_machine_id": 0,
+    "orphan_machine_id": 0,
+    "null_datetime": 0,
+    "duplicate_machine_time_groups": 0
+  }
+}
